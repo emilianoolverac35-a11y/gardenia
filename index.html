@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GARDENIA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main class="page">
+  <section class="intro" id="intro">
+    <p class="eyebrow">UN PEQUEÑO JARDÍN PARA TI</p>
+    <h1>GARDENIA</h1>
+    <p class="intro-copy">Hay cosas bonitas que merecen florecer sin prisa.</p>
+    <button id="enterBtn" class="text-button">Entrar al jardín <span>→</span></button>
+  </section>
+
+  <section class="garden hidden" id="garden">
+    <div class="sunlight"></div>
+    <p class="eyebrow garden-label">UN MOMENTO PARA DETENERSE</p>
+    <div class="flower-wrap">
+      <svg class="flower" viewBox="0 0 400 470" role="img" aria-label="Una gardenia blanca">
+        <path class="stem" d="M202 440 C198 360 215 295 203 205"/>
+        <path class="leaf leaf-left" d="M203 345 C145 300 90 322 111 357 C136 380 176 366 203 345Z"/>
+        <path class="leaf leaf-right" d="M205 300 C260 255 315 274 296 311 C274 336 234 323 205 300Z"/>
+        <g class="bloom">
+          <ellipse class="petal p1" cx="200" cy="190" rx="45" ry="105" transform="rotate(-8 200 190)"/>
+          <ellipse class="petal p2" cx="200" cy="190" rx="43" ry="103" transform="rotate(54 200 190)"/>
+          <ellipse class="petal p3" cx="200" cy="190" rx="43" ry="103" transform="rotate(112 200 190)"/>
+          <ellipse class="petal p4" cx="200" cy="190" rx="42" ry="100" transform="rotate(170 200 190)"/>
+          <ellipse class="petal p5" cx="200" cy="190" rx="40" ry="96" transform="rotate(230 200 190)"/>
+          <ellipse class="petal p6" cx="200" cy="190" rx="32" ry="78" transform="rotate(290 200 190)"/>
+          <ellipse class="center" cx="200" cy="190" rx="23" ry="32"/>
+        </g>
+      </svg>
+    </div>
+    <button id="bloomBtn" class="light-button" aria-label="Hacer florecer la gardenia"><span></span></button>
+    <p class="hint" id="hint">Toca el pequeño punto de luz</p>
+    <button id="letterBtn" class="letter-button hidden">Hay algo para ti <span>✉</span></button>
+    <div class="envelope hidden" id="envelope">
+      <div class="letter">
+        <p class="eyebrow">PARA TI</p>
+        <h2>Un detalle sencillo</h2>
+        <p id="letterBody">Quería regalarte algo distinto: un pequeño momento bonito, hecho con cariño. Ojalá esta gardenia te recuerde que incluso las cosas más sencillas pueden alegrar un día.</p>
+        <p class="signature" id="signature">— Con cariño</p>
+      </div>
+    </div>
+    <button id="soundBtn" class="sound-button" aria-label="Activar sonido">♫ Sonido</button>
+  </section>
+</main>
+<script src="js/app.js"></script>
+</body>
+</html>
